@@ -1,0 +1,4 @@
+0 Myocardial Infarction
+1 Abnormal Heartbeat
+2 Previous History of MI
+3 Normal
